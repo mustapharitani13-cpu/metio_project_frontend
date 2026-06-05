@@ -2,7 +2,7 @@ import { useState } from "react";
 import axios from "axios";
 import "../App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://metio-project-backend-1.onrender.com";
 
 export default function Auth({ onLogin }) {
   const [isLogin, setIsLogin] = useState(true);
