@@ -3,7 +3,7 @@ import axios from "axios";
 import Auth from "./components/Auth";
 import "./App.css";
 
-const API_URL = "https://metio-project-backend.onrender.com";
+const API_URL = "http://127.0.0.1:8000";
 
 function formatTime() {
   return new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
